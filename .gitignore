@@ -1,0 +1,16 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python / virtual environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated audio files
+input.wav
+reply.mp3
